@@ -1,0 +1,20 @@
+[
+  {
+    "guid": "5b878b24-a081-4878-8071-8d7d4e351eb5",
+    "name": "Cinepathy",
+    "owner": "Cinepathy",
+    "category": "General",
+    "overview": "Record completed Jellyfin films and episodes in Cinepathy.",
+    "description": "Per-user playback linking and durable completion delivery. Requires Cinepathy migration 086.",
+    "versions": [
+      {
+        "version": "0.3.0.0",
+        "targetAbi": "12.4.0.0",
+        "timestamp": "1980-01-01T00:00:00+00:00",
+        "changelog": "See release notes. Server ABI 12.4.0.0.",
+        "sourceUrl": "https://github.com/cineverie/jellyfin-plugin/releases/download/jellyfin-v0.3.0.0/cinepathy-jellyfin-0.3.0.0.zip",
+        "checksum": "f52053767299129f19067a79520cdee1"
+      }
+    ]
+  }
+]
